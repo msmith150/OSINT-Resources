@@ -11,7 +11,7 @@
 - [Baidu](http://www.baidu.com/)
 - [Search Code](https://searchcode.com/)
 - [Dork Search](https://dorksearch.com/)
-- [UserSearch.org](https://usersearch.org/)
+- [UserSearch.com](https://usersearch.com/)
 - [Wayback Machine](https://archive.org/web/)
 - [ChatGPT](https://chatgpt.com/)
 - [Google Gemini](https://gemini.google.com/app)
