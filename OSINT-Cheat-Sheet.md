@@ -47,7 +47,7 @@
   - [Skymem (email finder tool)](https://www.skymem.info)
   - [Scribd VPDFS (free Scribd document download)](https://scribd.vpdfs.com/)
   - [Namechk (username checker)](https://namechk.com/)
-  - [Usersearch (username checker)](https://usersearch.org)
+  - [Usersearch (username checker)](https://usersearch.com/)
   - [Check usernames (username checker)](https://checkusernames.com/)
   - [Instant username (username checker)](https://instantusername.com)
   - [Find American people complete info](https://www.zabasearch.com/)
