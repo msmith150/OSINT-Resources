@@ -269,7 +269,7 @@
 - **GLEIF (company information recon)**: [https://search.gleif.org](https://search.gleif.org)
 - **OffShoreLeaks (offshore papers database)**: [https://offshoreleaks.icij.org](https://offshoreleaks.icij.org)
 - **Papers (company papers)**: [https://www.pappers.fr](https://www.pappers.fr)
-- **EU Business registers**: [https://e-justice.europa.eu/content_business_registers_in_member_states-106-en.do](https://e-justice.europa.eu/content_business_registers_in_member_states-106-en.do)
+- **EU Business registers**: [https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-eu-countries_en](https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-eu-countries_en)
 - **Companies database**: [https://www.aihitdata.com/search/companies](https://www.aihitdata.com/search/companies)
 - **Organizations OSINT**: [https://traversals.com/blog/osint-tools/](https://traversals.com/blog/osint-tools/)
 - **Zefix (Swiss business search)**: [https://zefix.ch/](https://zefix.ch/)
